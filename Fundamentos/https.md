@@ -1,0 +1,2 @@
+[Https]: Http com certificado ssl, (Secure Sockets Layer), permitindo o uso de certificados pra manter a segurança com base em criptografia. Melhora o desempenho e o engajamento. Bons sites precisam ter https, pra evitar rejeição em motores de busca e estratégias de seo(Search engine optimization.), o que ocasiona em maior conversão da taxa de vendas, e privacidade dos dados.
+Começa com https://, usa a porta 443, usa SSL e transmite dados de forma criptografada.
